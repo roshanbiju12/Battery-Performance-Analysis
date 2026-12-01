@@ -1,0 +1,18 @@
+{
+    "model": "Linear Regression",
+    "input_feature": "Relative_Energy_Percent",
+    "target": "SoH_Percent",
+    "training_samples": 636,
+    "training_batteries": [
+        "B0005",
+        "B0006",
+        "B0007",
+        "B0018"
+    ],
+    "slope": 0.9240767313307975,
+    "intercept": 7.002807849502304,
+    "validated_using": "Leave-One-Battery-Out",
+    "application": "Post-discharge SoH estimation",
+    "minimum_training_relative_energy": 54.05947492957627,
+    "maximum_training_relative_energy": 100.19134621348222
+}

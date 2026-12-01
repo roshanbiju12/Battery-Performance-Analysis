@@ -1,0 +1,4 @@
+Model,MAE (%),RMSE (%),R-squared
+Linear Regression,1.6618,2.0913,-2.0554
+Polynomial Regression,5.1308,5.5889,-20.8213
+Random Forest,2.7398,2.9896,-5.244
